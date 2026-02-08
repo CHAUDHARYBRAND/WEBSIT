@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <style>
+        /* Modern Styles */
+        :root {
+            --primary-color: YELLOW;
+            --secondary-color: RED;
+            --bg-dark: RED;
+            --card-bg: rgba(255, 255, 255, 0.05);
+            --text-light: #f1f5f9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        }
+
+        body {
+            background-color: RED(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Animated Background */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 50% 50%, #1e293b 0%, #0f172a 100%);
+            z-index: -1;
+        }
+/* --- Professional Circular Profile Pic --- */
+        .profile-pic {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--primary);
+            box-shadow: 0 0 25px var(--primary);
+            margin-bottom: 25px;
+            transition: 0.5s;
+        }
+        .profile-pic:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 40px var(--primary);
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 2rem 10%;
+            align-items: center;
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            width: 100%;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li { margin-left: 30px; }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--text-light);
+            font-weight: 500;
+            transition: 0.3s;
+            opacity: 0.8;
+        }
+
+        nav ul li a:hover { opacity: 1; color: var(--primary-color); }
+         .story-section {
+            max-width: 850px;
+            margin: -80px auto 60px;
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(15px);
+            padding: 45px;
+            border-radius: 30px;
+            border: 1px solid rgba(255,255,255,0.08);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.6);
+        }
+
+        .story-text {
+            font-size: 1.15rem;
+            color: greenyellow;
+            text-align: center;
+            line-height: 1.8;
+            font-weight: bold;
+        }
+
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .hero1 {
+            height: 10vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            letter-spacing: -1px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: white;
+            max-width: 600px;
+            margin-bottom: 2rem;
+        }
+
+        /* Glass Cards */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 80px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 20px;
+            backdrop-filter: blur(5px);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary-color);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+
+        /* Buttons */
+        .cta-button {
+            background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 10px 20px rgba(0, 210, 255, 0.3);
+            transition: 0.3s;
+        }
+
+        .cta-button:hover {
+            box-shadow: 0 15px 30px rgba(0, 210, 255, 0.5);
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 50px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: burlywood;
+        }
+.contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+
+        .contact-link {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 0px;
+            justify-content: center;
+        }
+
+        .contact-link span { color: var(--primary); }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            nav ul { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">PORTFOLIO</div>
+        <ul>
+             <li><a href="#">Home</a></li>
+            <li><a href="#Services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <br><br><br><br><br><br><br><br><br>
+        <p style="color: var(--primary-color); font-weight: bold; margin-bottom: 10px;">Hello Everyone</p>
+        
+    <img src="grok_image_ss1w6.jpg" alt="" class="profile-pic">
+        <h1>ARMAN <span style="color: var(--primary-color);">WAHID,</span> ARAIN</h1>
+        <p>I AM AVALIBLE HERE FOR YOU AND YOUR WORK</p>
+    </section>
+<div class="container">
+        <div class="story-section" data-aos="fade-up">
+            <h2 style="text-align: center; color: var(--primary); margin-bottom: 20px;">Success Story</h2>
+            <p class="story-text">
+                "Arman Wahid, a passionate Digital Marketer, Graphic Designer and Web Developer at the Professional level, achieved a major milestone by joining the 2-month <strong>'Digital Marketing'</strong> course under the <strong>IBA PITP (People's Information Technology Program)</strong> by IBA Sukkur University and the 6-month <strong>'Graphics Designing'</strong>& <strong>'Web Development'</strong> Courses under the <strong>Islamic Institute of IT </strong> Through this prestigious program, he excelled in advanced marketing, designing or web development strategies. Despite budget constraints, Arman Wahid showed incredible resilience by mastering <strong>'Digital Marketing, Graphics Designing & Web Designing'</strong> using his laptop & smartphone. By combining his talent with Digital Marketing skills learned at IBA PITP, he now delivers high-impact creative solutions."
+            </p>
+        </div>
+
+    <div class="container" id="Services">
+        <h2 class="section-title">My Services</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>DIGITAL MARKETER</h3>
+                <p>I am provide Every type of Marketing services like as SM or Email Marketing etc,& We have complete Marketing Course for Biggners.</p>
+            </div>
+            <div class="card">
+                <h3>WEB DEVELOPER</h3>
+                <p>I am create every type of professional Websites like as E-commerce, Portfolio etc, & We have complete Web Development Course for Biggners.</p>
+            </div>
+            <div class="card">
+                <h3>GRAPHIC DESINER</h3>
+                <p>Here all type of design created on your order like as logos, YT tumbnails, posts etc, & here also have complete Graphics course for Biggners.</p>
+            </div>
+     </div>
+    </div>
+    <section class="hero1">
+  <a href="certificate.html" class="cta-button">View My Certification</a>
+   </section><br><br>
+         <div class="card" style="text-align: center;">
+                <h3>My Blogs</h3>
+                <p>I am already created all services blogs for easier to everyone. and all blogs createed professionally or significantly.</p>
+            </div>
+     </div>
+    <section class="hero1">
+  <a href="Blog.html" class="cta-button">View My Blogs</a>
+   </section>
+    <section class="container" id="about" style="text-align: center;">
+        <h2 class="section-title">About Us</h2>
+        <div class="card" style="max-width: 600px; margin: 0 auto;">
+            <p>Are you get every about for me?  <strong>Yes</strong> <br>I am tell about us or our wokrs are Graphics designing,Digital Merketing And Web Creation.</p>
+        </div>
+    </section>
+    <section class="container" id="contact" style="text-align: center;">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="card" style="max-width: 600px; margin: 0 auto;">
+            <p>Are you get every service? Let come to create everything new.</p><br>
+            <div class="contact-info">
+            <a href="https://wa.me/923223618290" class="cta-button">
+                <span>WhatsApp:</span> 03223618290
+            </a>
+            <a href="mailto:armanaliarain4554@gmail.com" class="cta-button">
+                <span>Email:</span> ARMAN ALI</a>
+        </div>
+            <br>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Developed with ❤️ by [ARMAN WAHID]</p>
+    </footer>
+    </div>
+</body>
+</html>

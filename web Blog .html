@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web Blog</title>
+    <style>
+        /* CSS Styling */
+        :root {
+            --primary-color: #2563eb;
+            --text-dark: #1e293b;
+            --text-light: #64748b;
+            --bg-body: #f8fafc;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-body);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background: #ffffff;
+            padding: 1.5rem 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            
+        }
+
+        nav ul li { margin-left: 20px; }
+        nav ul li a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover { color: var(--primary-color); }
+
+        /* Hero / Featured */
+        .featured-header {
+            text-align: center;
+            padding: 60px 20px;
+            background: #fff;
+            border-bottom: 1px solid #e2e8f0;
+            margin-bottom: 40px;
+        }
+
+        /* Layout Container */
+        .container {
+            max-width: 1100px;
+           max-height:800px;
+            margin: 0 auto;
+            display: flex;
+            gap: 30px;
+            padding: 0 20px;
+        }
+
+        /* Main Blog Area */
+        main { flex: 2; }
+
+        .post-card {
+            background: #fff;
+            margin-bottom: 30px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .post-card:hover { transform: translateY(-5px); }
+
+        .post-img {
+            width: 100%;
+            height: 550px;
+            background: #cbd5e1;
+            object-fit: cover;
+        }
+
+        .post-content { padding: 25px; }
+        .post-category {
+            color: var(--primary-color);
+            font-size: 0.85rem;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .post-title {
+            font-size: 1.8rem;
+            margin: 10px 0;
+            text-decoration: none;
+            color: var(--text-dark);
+            display: block;
+        }
+
+        .post-excerpt { color: var(--text-light); margin-bottom: 15px; }
+
+        /* Sidebar */
+        aside { flex: 1; }
+
+        .sidebar-widget {
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .widget-title {
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+            border-bottom: 2px solid var(--primary-color);
+            display: inline-block;
+        }
+
+        .category-list { list-style: none; }
+        .category-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .category-list li a { text-decoration: none; color: var(--text-light); }
+
+        footer {
+            background: #1e293b;
+            color: white;
+            text-align: center;
+            padding: 40px 0;
+            margin-top: 60px;
+        }
+.contact-form button{
+  margin-top:20px;
+  background:var(--green);
+  color:#fff;
+  border:none;
+  padding:14px 22px;
+  border-radius:6px;
+  font-size:15px;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.contact-form button:hover{
+  opacity:.9;
+}
+
+
+        /* Responsive */
+        @media (max-width: 850px) {
+            .container { flex-direction: column; }
+            header { padding: 1rem 5%; }
+            nav ul {flex-direction: row; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">CHAUDHARY BLOG</a>
+      
+    </header>
+    <br>
+    <div class="container">
+        <main>
+            <article class="post-card">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800" alt="Tech" class="post-img">
+                <div class="post-content">
+                    <span class="post-category">Technology</span>
+                    <a href="#" class="post-title">In 2026  Web Development  Trends</a>
+                    <p class="post-excerpt">AI and Modern Frameworks are change the world of Web development. Let's Come to See How to taught You...?</p>
+ <p><strong>1. AI-First Development:</strong> From Helper to Core Workflow
+In 2026, AI isn't optional—it's baseline. Tools like GitHub Copilot, Cursor, Claude, and advanced versions of ChatGPT/Gemini have evolved into full partners:<br>
+&diams; They scaffold entire features from natural language prompts or even Figma designs
+Generate, refactor, and debug code with deep project context
+Suggest architecture decisions, write tests, and optimize performance
+Developers now spend less time on boilerplate or mechanical coding and more on high-level thinking: user experience, system design, business logic, and creative problem-solving.<br>
+&diams;  Productivity has tripled for many teams thanks to AI agents that handle routine tasks autonomously. Junior roles have shifted—AI handles much of the "first-draft" code, so humans focus on validation, architecture, and innovation.<br>
+&diams;  Key takeaway: AI amplifies human creativity rather than replacing it. The best developers in 2026 are those who master prompting, reviewing AI output, and integrating it seamlessly.<br>
+<strong>2. Modern Frameworks:</strong> Meta-Frameworks and Server-First Dominate
+Gone are the days of piecing together routers, bundlers, and state managers manually. In 2026, meta-frameworks have become the default starting point for most professional projects.<br>
+&diams;  Popular choices include:<br>
+&diams;  Next.js (React-based) — Still king for full-stack React apps with Server Components, edge rendering, and seamless data fetching
+Nuxt (Vue-based) — Excellent for content-heavy or hybrid apps
+Remix / SvelteKit — Gaining strong adoption for their focus on web fundamentals and performance
+Astro — Ideal for content sites, marketing pages, and islands architecture (partial hydration)<br>
+&diams;  Trends shaping frameworks right now:<br>
+&diams;  Server-first architectures → Logic moves closer to the server/edge for better performance and security
+React Server Components (now mature in React 19+) → Reduce client-side JavaScript dramatically
+TanStack suite (Query, Router, Table, Form) → The de-facto standard for data logic across frameworks<br>
+&diams;  TypeScript everywhere → Plain JavaScript in pro projects is increasingly seen as legacy<br>
+&diams;  Frameworks now handle routing, data fetching, caching, rendering strategies (SSR, SSG, ISR), and deployment in one cohesive system.<br>
+<strong>3. The Perfect Storm:</strong> AI + Modern Frameworks<br>
+&diams;  The real magic happens when these two worlds collide:<br>
+&diams;  AI tools generate perfect Next.js or SvelteKit boilerplate in seconds
+They suggest optimal TanStack Query patterns or React Server Component usage
+They auto-optimize images, implement edge caching, or convert designs to responsive Tailwind/Shadcn UI code<br>
+&diams;  Agentic workflows let developers say: "Build a dashboard with auth, real-time updates, and dark mode" — and get 80% of the way there instantly
+This combo has democratized high-quality web development. Non-coders can prototype quickly with AI + no-code/low-code platforms, while pros ship complex SaaS apps faster than ever.<br>
+     <strong>4. What Won't Change (Yet):</strong> The Human Element
+Despite all this progress:<br>
+&diams;  Strategy, branding, and true innovation still need human vision
+Complex integrations, security audits, accessibility edge cases, and ethical decisions remain human responsibilities<br>
+&diams;  Debugging weird production issues or optimizing for specific business constraints often requires deep expertise
+AI handles the "how" incredibly well—but humans define the "what" and "why".
+Final Thoughts: Embrace It or Get Left Behind
+In 2026, the question isn't "Will AI change web development?" — it's "How fast can you adapt?"<br>
+&diams;  The winning stack today looks something like:
+A meta-framework (Next.js / Nuxt / SvelteKit)
+TypeScript + Tailwind / Shadcn UI
+TanStack tools for data
+AI coding assistants (Copilot, Cursor, Claude) in daily workflow
+Edge deployment (Vercel, Netlify, Cloudflare)
+Web development isn't dying—it's evolving into something more powerful and creative. Developers who treat AI as a multiplier and master modern frameworks will build the most innovative, performant, and user-loved experiences on the web.
+</p><br><br>
+ <img src="image.jpg" height="500px" width="400px">
+<img src="image.jpg" height="500px" width="400px">
+    <footer>
+        <p>&copy; 2026 Chaudhary Blog. All Rights Reserved.</p>
+    </footer>
+                </div>
+            </article>
+        </main>
+    </div>
+    </body>
+
+</html>
